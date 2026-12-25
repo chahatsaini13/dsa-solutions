@@ -14,6 +14,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/chahatsaini13/dsa-solutions/tree/master/0130-surrounded-regions) |
 | [0137-single-number-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0137-single-number-ii) |
+| [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/chahatsaini13/dsa-solutions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/chahatsaini13/dsa-solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/chahatsaini13/dsa-solutions/tree/master/0200-number-of-islands) |
@@ -50,6 +51,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/chahatsaini13/dsa-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/chahatsaini13/dsa-solutions/tree/master/0127-word-ladder) |
 | [0146-lru-cache](https://github.com/chahatsaini13/dsa-solutions/tree/master/0146-lru-cache) |
+| [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/chahatsaini13/dsa-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chahatsaini13/dsa-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -58,6 +60,7 @@
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chahatsaini13/dsa-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/chahatsaini13/dsa-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/chahatsaini13/dsa-solutions/tree/master/0191-number-of-1-bits) |
 ## Tree
 |  |
@@ -192,6 +195,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/chahatsaini13/dsa-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
 | [0354-russian-doll-envelopes](https://github.com/chahatsaini13/dsa-solutions/tree/master/0354-russian-doll-envelopes) |
@@ -381,4 +385,12 @@
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/chahatsaini13/dsa-solutions/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/chahatsaini13/dsa-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/chahatsaini13/dsa-solutions/tree/master/1934-confirmation-rate) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
