@@ -58,6 +58,7 @@
 | [0217-contains-duplicate](https://github.com/chahatsaini13/dsa-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/chahatsaini13/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
+| [0383-ransom-note](https://github.com/chahatsaini13/dsa-solutions/tree/master/0383-ransom-note) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chahatsaini13/dsa-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/chahatsaini13/dsa-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
@@ -245,6 +246,7 @@
 | [0115-distinct-subsequences](https://github.com/chahatsaini13/dsa-solutions/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/chahatsaini13/dsa-solutions/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/chahatsaini13/dsa-solutions/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/chahatsaini13/dsa-solutions/tree/master/0383-ransom-note) |
 | [0844-backspace-string-compare](https://github.com/chahatsaini13/dsa-solutions/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/chahatsaini13/dsa-solutions/tree/master/0856-score-of-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/chahatsaini13/dsa-solutions/tree/master/1143-longest-common-subsequence) |
@@ -400,6 +402,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/chahatsaini13/dsa-solutions/tree/master/0383-ransom-note) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
