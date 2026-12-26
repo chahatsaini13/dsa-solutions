@@ -59,6 +59,7 @@
 | [0242-valid-anagram](https://github.com/chahatsaini13/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/chahatsaini13/dsa-solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/chahatsaini13/dsa-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/chahatsaini13/dsa-solutions/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/chahatsaini13/dsa-solutions/tree/master/1189-maximum-number-of-balloons) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chahatsaini13/dsa-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -249,6 +250,7 @@
 | [0127-word-ladder](https://github.com/chahatsaini13/dsa-solutions/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/chahatsaini13/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/chahatsaini13/dsa-solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/chahatsaini13/dsa-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/chahatsaini13/dsa-solutions/tree/master/0771-jewels-and-stones) |
 | [0844-backspace-string-compare](https://github.com/chahatsaini13/dsa-solutions/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/chahatsaini13/dsa-solutions/tree/master/0856-score-of-parentheses) |
@@ -407,9 +409,14 @@
 | ------- |
 | [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/chahatsaini13/dsa-solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/chahatsaini13/dsa-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/chahatsaini13/dsa-solutions/tree/master/1189-maximum-number-of-balloons) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/chahatsaini13/dsa-solutions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
