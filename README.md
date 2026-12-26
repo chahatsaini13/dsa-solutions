@@ -34,6 +34,7 @@
 | [1014-best-sightseeing-pair](https://github.com/chahatsaini13/dsa-solutions/tree/master/1014-best-sightseeing-pair) |
 | [1250-check-if-it-is-a-good-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/1250-check-if-it-is-a-good-array) |
 | [1254-number-of-closed-islands](https://github.com/chahatsaini13/dsa-solutions/tree/master/1254-number-of-closed-islands) |
+| [1480-running-sum-of-1d-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/chahatsaini13/dsa-solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1631-path-with-minimum-effort](https://github.com/chahatsaini13/dsa-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1642-furthest-building-you-can-reach](https://github.com/chahatsaini13/dsa-solutions/tree/master/1642-furthest-building-you-can-reach) |
@@ -302,6 +303,7 @@
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/chahatsaini13/dsa-solutions/tree/master/0713-subarray-product-less-than-k) |
+| [1480-running-sum-of-1d-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [3903-smallest-stable-index-i](https://github.com/chahatsaini13/dsa-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Stack
