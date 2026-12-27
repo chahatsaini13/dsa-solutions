@@ -267,6 +267,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/chahatsaini13/dsa-solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/chahatsaini13/dsa-solutions/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/chahatsaini13/dsa-solutions/tree/master/0231-power-of-two) |
