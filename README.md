@@ -265,6 +265,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/chahatsaini13/dsa-solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/chahatsaini13/dsa-solutions/tree/master/0070-climbing-stairs) |
+| [0231-power-of-two](https://github.com/chahatsaini13/dsa-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0509-fibonacci-number) |
@@ -276,6 +277,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/chahatsaini13/dsa-solutions/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chahatsaini13/dsa-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Memoization
@@ -309,6 +311,7 @@
 | ------- |
 | [0137-single-number-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/chahatsaini13/dsa-solutions/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/chahatsaini13/dsa-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
 ## Sliding Window
 |  |
