@@ -8,7 +8,7 @@ public:
         string s = to_string(x);
         int j = s.size() - 1;
 
-        for(int i = 0; i < s.size(); i++){
+        for(int i = 0; i < j; i++){
             if(s[i] != s[j]){
                 return false;
             }
