@@ -256,6 +256,7 @@
 | [0856-score-of-parentheses](https://github.com/chahatsaini13/dsa-solutions/tree/master/0856-score-of-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/chahatsaini13/dsa-solutions/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/chahatsaini13/dsa-solutions/tree/master/1189-maximum-number-of-balloons) |
+| [3894-traffic-signal-color](https://github.com/chahatsaini13/dsa-solutions/tree/master/3894-traffic-signal-color) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -274,6 +275,7 @@
 | [3870-count-commas-in-range](https://github.com/chahatsaini13/dsa-solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/chahatsaini13/dsa-solutions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -338,6 +340,7 @@
 | [0844-backspace-string-compare](https://github.com/chahatsaini13/dsa-solutions/tree/master/0844-backspace-string-compare) |
 | [2751-robot-collisions](https://github.com/chahatsaini13/dsa-solutions/tree/master/2751-robot-collisions) |
 | [3842-toggle-light-bulbs](https://github.com/chahatsaini13/dsa-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/chahatsaini13/dsa-solutions/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
