@@ -41,6 +41,7 @@
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/chahatsaini13/dsa-solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1631-path-with-minimum-effort](https://github.com/chahatsaini13/dsa-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1642-furthest-building-you-can-reach](https://github.com/chahatsaini13/dsa-solutions/tree/master/1642-furthest-building-you-can-reach) |
+| [1710-maximum-units-on-a-truck](https://github.com/chahatsaini13/dsa-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2187-minimum-time-to-complete-trips](https://github.com/chahatsaini13/dsa-solutions/tree/master/2187-minimum-time-to-complete-trips) |
 | [2751-robot-collisions](https://github.com/chahatsaini13/dsa-solutions/tree/master/2751-robot-collisions) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chahatsaini13/dsa-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -198,6 +199,7 @@
 | [0455-assign-cookies](https://github.com/chahatsaini13/dsa-solutions/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/chahatsaini13/dsa-solutions/tree/master/0860-lemonade-change) |
 | [1642-furthest-building-you-can-reach](https://github.com/chahatsaini13/dsa-solutions/tree/master/1642-furthest-building-you-can-reach) |
+| [1710-maximum-units-on-a-truck](https://github.com/chahatsaini13/dsa-solutions/tree/master/1710-maximum-units-on-a-truck) |
 ## Two Pointers
 |  |
 | ------- |
@@ -215,6 +217,7 @@
 | [0455-assign-cookies](https://github.com/chahatsaini13/dsa-solutions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/chahatsaini13/dsa-solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1710-maximum-units-on-a-truck](https://github.com/chahatsaini13/dsa-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2751-robot-collisions](https://github.com/chahatsaini13/dsa-solutions/tree/master/2751-robot-collisions) |
 | [3842-toggle-light-bulbs](https://github.com/chahatsaini13/dsa-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
