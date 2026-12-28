@@ -6,7 +6,6 @@ public:
 
         for(int i = 0; i < strs.size(); i++){
             string temp = strs[i];
-
             sort(temp.begin(), temp.end());
 
             f[temp].push_back(strs[i]);
