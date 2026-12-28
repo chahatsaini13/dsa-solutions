@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/chahatsaini13/dsa-solutions/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/chahatsaini13/dsa-solutions/tree/master/0055-jump-game) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chahatsaini13/dsa-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/chahatsaini13/dsa-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -53,6 +54,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/chahatsaini13/dsa-solutions/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chahatsaini13/dsa-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/chahatsaini13/dsa-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/chahatsaini13/dsa-solutions/tree/master/0127-word-ladder) |
@@ -209,6 +211,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/chahatsaini13/dsa-solutions/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/chahatsaini13/dsa-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/chahatsaini13/dsa-solutions/tree/master/0242-valid-anagram) |
@@ -252,6 +255,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/chahatsaini13/dsa-solutions/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/chahatsaini13/dsa-solutions/tree/master/0049-group-anagrams) |
 | [0115-distinct-subsequences](https://github.com/chahatsaini13/dsa-solutions/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/chahatsaini13/dsa-solutions/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/chahatsaini13/dsa-solutions/tree/master/0242-valid-anagram) |
