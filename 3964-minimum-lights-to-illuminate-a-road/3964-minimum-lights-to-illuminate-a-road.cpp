@@ -15,28 +15,23 @@ public:
             }
         }
 
-        vector<bool> vis(n, false);
+        int res = 0;
         int count = 0;
+        int gap = 0;
 
         for(int i = 0; i < n; i++) {
             count += diff[i];
-            vis[i] = (count > 0);
-        }
 
-        int res = 0;
-        int i = 0;
-
-        while(i < n) {
-            if(vis[i]) {
-                i++;
-                continue;
+            if(count == 0) {
+                gap++;
             }
-
-            int pos = min(i + 1, n - 1);
-            res++;
-            int right = min(n - 1, pos + 1);
-            i = right + 1;
+            else {
+                res += (gap + 2) / 3;
+                gap = 0;
+            }
         }
+
+        res += (gap + 2) / 3;
 
         return res;
     }
