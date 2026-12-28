@@ -21,6 +21,7 @@
 | [0198-house-robber](https://github.com/chahatsaini13/dsa-solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/chahatsaini13/dsa-solutions/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/chahatsaini13/dsa-solutions/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/chahatsaini13/dsa-solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/chahatsaini13/dsa-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -340,6 +341,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/chahatsaini13/dsa-solutions/tree/master/0238-product-of-array-except-self) |
 | [0713-subarray-product-less-than-k](https://github.com/chahatsaini13/dsa-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/chahatsaini13/dsa-solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/1480-running-sum-of-1d-array) |
