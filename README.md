@@ -23,6 +23,7 @@
 | [0217-contains-duplicate](https://github.com/chahatsaini13/dsa-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/chahatsaini13/dsa-solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/chahatsaini13/dsa-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0407-trapping-rain-water-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/chahatsaini13/dsa-solutions/tree/master/0416-partition-equal-subset-sum) |
@@ -63,6 +64,7 @@
 | [0217-contains-duplicate](https://github.com/chahatsaini13/dsa-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/chahatsaini13/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/chahatsaini13/dsa-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/chahatsaini13/dsa-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/chahatsaini13/dsa-solutions/tree/master/0771-jewels-and-stones) |
@@ -77,6 +79,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/chahatsaini13/dsa-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/chahatsaini13/dsa-solutions/tree/master/0191-number-of-1-bits) |
+| [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Tree
 |  |
 | ------- |
@@ -166,6 +169,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0407-trapping-rain-water-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0743-network-delay-time](https://github.com/chahatsaini13/dsa-solutions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/chahatsaini13/dsa-solutions/tree/master/0778-swim-in-rising-water) |
@@ -216,6 +220,7 @@
 | [0217-contains-duplicate](https://github.com/chahatsaini13/dsa-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/chahatsaini13/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/chahatsaini13/dsa-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0455-assign-cookies](https://github.com/chahatsaini13/dsa-solutions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -427,6 +432,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/chahatsaini13/dsa-solutions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/chahatsaini13/dsa-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/chahatsaini13/dsa-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/chahatsaini13/dsa-solutions/tree/master/1189-maximum-number-of-balloons) |
@@ -439,4 +445,12 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/chahatsaini13/dsa-solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/chahatsaini13/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
