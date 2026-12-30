@@ -46,6 +46,7 @@
 | [1631-path-with-minimum-effort](https://github.com/chahatsaini13/dsa-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1642-furthest-building-you-can-reach](https://github.com/chahatsaini13/dsa-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [1710-maximum-units-on-a-truck](https://github.com/chahatsaini13/dsa-solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/chahatsaini13/dsa-solutions/tree/master/2187-minimum-time-to-complete-trips) |
 | [2751-robot-collisions](https://github.com/chahatsaini13/dsa-solutions/tree/master/2751-robot-collisions) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chahatsaini13/dsa-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -74,6 +75,7 @@
 | [0771-jewels-and-stones](https://github.com/chahatsaini13/dsa-solutions/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/chahatsaini13/dsa-solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1512-number-of-good-pairs](https://github.com/chahatsaini13/dsa-solutions/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chahatsaini13/dsa-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/chahatsaini13/dsa-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
@@ -291,6 +293,7 @@
 | [0856-score-of-parentheses](https://github.com/chahatsaini13/dsa-solutions/tree/master/0856-score-of-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/chahatsaini13/dsa-solutions/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/chahatsaini13/dsa-solutions/tree/master/1189-maximum-number-of-balloons) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/chahatsaini13/dsa-solutions/tree/master/3894-traffic-signal-color) |
 ## Bidirectional Search
 |  |
@@ -459,6 +462,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/chahatsaini13/dsa-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/chahatsaini13/dsa-solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1512-number-of-good-pairs](https://github.com/chahatsaini13/dsa-solutions/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chahatsaini13/dsa-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
