@@ -100,6 +100,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/chahatsaini13/dsa-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/chahatsaini13/dsa-solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/chahatsaini13/dsa-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/chahatsaini13/dsa-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chahatsaini13/dsa-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -114,6 +115,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/chahatsaini13/dsa-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/chahatsaini13/dsa-solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/chahatsaini13/dsa-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/chahatsaini13/dsa-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chahatsaini13/dsa-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
@@ -133,6 +135,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/chahatsaini13/dsa-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0827-making-a-large-island](https://github.com/chahatsaini13/dsa-solutions/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/chahatsaini13/dsa-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/chahatsaini13/dsa-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1254-number-of-closed-islands](https://github.com/chahatsaini13/dsa-solutions/tree/master/1254-number-of-closed-islands) |
 | [1631-path-with-minimum-effort](https://github.com/chahatsaini13/dsa-solutions/tree/master/1631-path-with-minimum-effort) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chahatsaini13/dsa-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
