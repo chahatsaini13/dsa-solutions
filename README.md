@@ -226,6 +226,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/chahatsaini13/dsa-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/chahatsaini13/dsa-solutions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/chahatsaini13/dsa-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/chahatsaini13/dsa-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0713-subarray-product-less-than-k](https://github.com/chahatsaini13/dsa-solutions/tree/master/0713-subarray-product-less-than-k) |
@@ -502,4 +503,8 @@
 |  |
 | ------- |
 | [0337-house-robber-iii](https://github.com/chahatsaini13/dsa-solutions/tree/master/0337-house-robber-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/chahatsaini13/dsa-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
